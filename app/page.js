@@ -1,7 +1,7 @@
 "use client";
 import { useState, useEffect } from "react";
 
-const NASA_API_KEY = "p6CYulPEjgAlBtvMKkIDAEULz7FV6bMY1eMwJIM4"; // Replace with your NASA API key
+const NASA_API_KEY = "p6CYulPEjgAlBtvMKkIDAEULz7FV6bMY1eMwJIM4"; 
 
 function formatDate(date) {
   return date.toISOString().split("T")[0];
